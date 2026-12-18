@@ -16,8 +16,13 @@ Keep artifacts concise and in English. Keep private inputs local. Do not perform
 ## Folder Tree
 
     docs-harness/
+    ├── Affiliate Video Commerce/
+    │   └── README.md
     ├── BALE.json
-    └── INDEX.md
+    ├── INDEX.md
+    ├── plans/
+    │   ├── README.md
+    └── templates/plan.md
 
 ## Routing
 
@@ -25,9 +30,11 @@ Keep artifacts concise and in English. Keep private inputs local. Do not perform
 | :--- | :--- | :--- |
 | Test a business idea | [BALE.json](BALE.json) | Use its customer interviews, manual prototype, paid pilot, and proceed gate. |
 | Plan a budgeted experiment | [BALE.json](BALE.json) | Keep budget shares explicit and pass them to the finance domain through BALE. |
+| Build the affiliate video business | [Affiliate Video Commerce](Affiliate%20Video%20Commerce/README.md) | Keep its decision map, research, product evaluations, prototypes, and experiment records in this project folder. |
 | Check harness rules | [AGENTS.md](../AGENTS.md) | Follow the domain scope, privacy, and output rules. |
 
 ## Root resources
 
 - [AGENTS.md](../AGENTS.md) — domain scope and operating rules.
 - [BALE.json](BALE.json) — business experiment stages, decision gate, and budget shares.
+- [Affiliate Video Commerce](Affiliate%20Video%20Commerce/README.md) — canonical map and workspace for this business.
