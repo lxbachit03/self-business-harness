@@ -1,8 +1,18 @@
-# Harness Index
+# Self-Business Harness Index
 
-Start here after `AGENTS.md`, before other repository documents.
+This index combines the shared Base Harness routing with the Self-Business
+Harness experiment protocol. Start here after `AGENTS.md`, before other
+repository documents.
 
 ## Session retrieval
+
+For an SBH business request, read [BALE.json](BALE.json) before preparing an
+experiment. Record the target customer, problem, testable hypothesis, evidence,
+assumptions and stop criterion. Use the bounded sequence of five interviews, one
+manual prototype and a paid pilot. Proceed only if at least two of five prospects
+commit; otherwise revise the audience or offer. Keep private inputs local and do
+not contact prospects, publish, schedule or spend money without an explicit User
+request.
 
 Every session, including workers, runs these steps in order before any
 task, even a read-only lookup. Report unreadable files and pause dependent
@@ -89,6 +99,14 @@ until the evidence answers the task. Continue safe discovery across a
 missing route. Separate unrelated surveys. Apply [Routing and proof](templates/README.md#routing-and-proof)
 before editing INDEX or creating, moving or reclassifying a resource.
 Read-only work reports drift without repair.
+
+## SBH business routing
+
+| Intent | Resource | Guidance |
+| :--- | :--- | :--- |
+| Test a business idea | [BALE.json](BALE.json) | Use the five-interview, manual-prototype, paid-pilot sequence and the 2-of-5 proceed gate. |
+| Build or review the affiliate video business | [Affiliate Video Commerce](Affiliate%20Video%20Commerce/README.md) | Keep the decision map, research, prototypes, experiment plans and results in this workspace. |
+| Plan a budgeted experiment | [BALE.json](BALE.json) | Keep spending as a proposal. Do not spend or publish without a later explicit request. |
 
 ## Root resources
 

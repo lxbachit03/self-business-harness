@@ -1,12 +1,18 @@
 {
+  "harness": "Self-Business Harness",
   "domain": "business",
   "role": "Test a business idea with a bounded market experiment.",
+  "purpose": "Turn a business hypothesis into evidence through a bounded market experiment.",
   "stages": [
     "Interview five potential users about their last attempt and cost.",
     "Build one manual prototype for the most frequent problem.",
     "Offer a paid pilot and record explicit commitments."
   ],
   "gate": "Proceed only if at least two of five prospects commit. Otherwise revise the audience or offer.",
+  "boundaries": [
+    "Keep private inputs local.",
+    "Do not contact prospects, publish, schedule, spend money, or perform remote actions without an explicit User request."
+  ],
   "shares": {
     "discovery": 15,
     "prototype": 45,

@@ -1,11 +1,20 @@
-# Base Harness Repository
+# Self-Business Harness
 
-`docs-harness/` là context của repo dành cho AI agent: nguồn bằng chứng, quy tắc
-làm việc, kế hoạch, ticket và kiến thức domain. Bắt đầu từ
-[AGENTS.md](AGENTS.md), rồi [INDEX.md](docs-harness/INDEX.md).
+SBH dùng khung Base Harness chung để thử nghiệm ý tưởng kinh doanh với phạm vi
+được kiểm soát. `docs-harness/` là context của AI agent: nguồn bằng chứng, quy
+tắc làm việc, kế hoạch, ticket và bản đồ thử nghiệm. Bắt đầu từ
+[AGENTS.md](AGENTS.md), rồi [INDEX.md](docs-harness/INDEX.md) và
+[BALE.json](docs-harness/BALE.json).
 
-Xem [Triết lý thiết kế Harness](docs/PHILOSOPHY.md) để biết khi nào nên
-giao việc kiểm tra cho công cụ và khi nào agent cần hỏi người dùng.
+Mục tiêu của SBH là biến một giả thuyết kinh doanh thành bằng chứng có thể
+kiểm tra. Luồng mặc định là phỏng vấn năm khách hàng tiềm năng, làm một manual
+prototype cho vấn đề xuất hiện nhiều nhất, rồi đề nghị một paid pilot. Chỉ đi
+tiếp khi có ít nhất hai trên năm người cam kết rõ ràng.
+
+SBH giữ dữ liệu riêng tư ở local. Agent không liên hệ khách hàng, đăng nội dung,
+lập lịch, chi tiền hoặc thực hiện remote action khi chưa có yêu cầu cụ thể.
+
+Workspace kinh doanh chính là [Affiliate Video Commerce](docs-harness/Affiliate%20Video%20Commerce/README.md).
 
 ## Nguồn quy tắc
 
