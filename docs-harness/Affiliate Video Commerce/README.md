@@ -11,6 +11,8 @@ Create a long-term business plan for selecting affiliate offers, producing usefu
 - Domain: SBH. Use the selected SBH `AGENTS.md`, `docs-harness/INDEX.md`, and `BALE.json` as the operating context.
 - Starting concept from the user: choose another company's product, create a video about it, and attract interested customers through TikTok, Facebook, and possibly other channels; paid ads may be used when the economics support them.
 - Store every business-specific artifact in this folder, including research and experiment records. The README remains the canonical decision map.
+- The user wants to include students/learners, remote workers, gamers/streamers, and people in small rooms. For the first video, use the shared need of making a small desk more useful and attractive.
+- The user has directed an immediate organic TikTok affiliate pilot for one product. Paid spend has not been requested.
 - The first market is undecided. Vietnam is a candidate hypothesis only, not a decision.
 - Apply the SBH experiment gate: interview five potential customers about their last attempt and cost, build one manual prototype for the most frequent problem, and offer a paid pilot. Proceed only if at least two of five prospects commit; otherwise revise the audience or offer.
 - Keep durable artifacts in English and respond to the user in Vietnamese.
@@ -19,14 +21,15 @@ Create a long-term business plan for selecting affiliate offers, producing usefu
 
 ## Decisions so far
 
-- None.
+- [Choose the first affiliate beachhead](#ticket-01-choose-the-first-affiliate-beachhead): The first product is the Micofi wooden monitor stand; Vietnam remains a working assumption. See [Product Research 01](Product-Research-01.md).
+- [Video 01 brief](Video-01-Storyboard.md): Draft a faceless before-and-after product demonstration; real product footage and an eligible affiliate link are still needed.
 
 ## Not yet specified
 
-- The first market, audience, recurring customer problem, and product category.
-- Candidate affiliate products and programs, including commission, attribution, refund terms, and paid-traffic restrictions.
+- The first market is not confirmed; Vietnam is only the working assumption for this first TikTok Shop check.
+- The exact TikTok Shop affiliate listing, active variant, stock, commission, account eligibility, and link method.
 - Product evidence, video claims, affiliate disclosures, and platform-specific advertising rules for the selected market and channels.
-- The user's sustainable video-production capacity, audience assets, available time, and acceptable test-risk boundary.
+- The user's available product footage or seller-authorized creative assets, sustainable video-production capacity, audience assets, time, and acceptable test-risk boundary.
 - The conversion path, attribution approach, contribution margin, allowable acquisition cost, and evidence required before scaling paid ads.
 - How the business should expand into additional products, channels, owned audience, or delegated production after a pilot works.
 
@@ -41,7 +44,14 @@ Create a long-term business plan for selecting affiliate offers, producing usefu
 Which initial market, customer segment, recurring problem, and product category should anchor the first experiment? Choose a narrow beachhead that can be tested through customer interviews before committing to a product.
 
 Type: grilling
-Status: open
+Status: resolved
+
+### Answer
+
+- The user wants to reach all four audience groups: students/learners, remote workers, gamers/streamers, and people in small rooms. The first content hypothesis is a shared need: making a limited desk more useful and visually tidy.
+- The selected first product is the Micofi wooden monitor stand (brand code AW-KMH-MWH). The initial variant to verify is 50 x 20 x 8 cm in a wood finish. Do not substitute another size or seller listing without checking that its specifications match the video.
+- Vietnam is a working market assumption because the available product and TikTok Shop sources are Vietnam-specific; the user has not explicitly confirmed it.
+- The selection is based on verified product specifications and third-party marketplace signals, not proof of TikTok Shop affiliate availability or commission. See [Product Research 01](Product-Research-01.md).
 
 ## Ticket 02: Set a sustainable creator and video-production model
 
