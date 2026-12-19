@@ -113,5 +113,3 @@ Lệnh này chỉ đọc và không chạy bộ giải.
 ```text
 python -I .agents/skills/harness-check/scripts/harness_check.py --formal --full
 ```
-
-[Tổng kết nghiên cứu và lộ trình tạm dừng](R&D/formal-methods-skills-research/README.md).
