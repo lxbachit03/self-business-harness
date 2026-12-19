@@ -1,5 +1,8 @@
-.local/
-.env*
-__pycache__/
-!/AGENTS.md
-!/docs-harness/
+# No file in this repository is ignored (User decision 2026-10-05, #046).
+# The global excludes file on this machine targets other repositories; this
+# rule re-includes everything it would hide here.
+!*
+
+# Local clones used as test sources; only the README is tracked.
+/mock-sources/*
+!/mock-sources/README.md

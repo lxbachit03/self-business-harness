@@ -1,32 +1,38 @@
-# <Business map name>
+# Execution Plan Resource
 
-## Destination
+ID: #<next-sequence>_<creation-kind>_<MMDD>
+TAG: [<applicable-classification; omit this line for an unclassified plan>]
+PRIORITY: [<CRITIAL|MEDIUM|NORMAL>]
+TITLE: <title>
+CREATED: <YYYY-MM-DD>
+STATUS: active
+REFERENCES:
+- <path-or-resource-id>
 
-<Describe the plan, decision, or change this map will make clear.>
+## Outcome
 
-## Notes
+<Observable result and acceptance evidence.>
 
-<Domain, selected resources, language, privacy, and standing preferences.>
+## Context and Authority
 
-## Decisions so far
+<Relevant sources, baseline, existing changes, User request and inherited scope.>
 
-- None.
+## Scope and Approach
 
-## Not yet specified
+<In scope, exclusions, dependencies, and smallest coherent sequence.>
 
-- <Broad in-scope unknowns that are not yet sharp enough to become tickets.>
+## Risks and Recovery
 
-## Out of scope
+<Each reported risk with proposal/mitigation; recovery and stop conditions.>
 
-- <Work excluded from this map and why.>
+## Progress
 
-## Ticket 01: <Decision or prerequisite task>
+- [ ] <Verifiable step.>
 
-### Question
+## Validation
 
-<One decision or manual prerequisite.>
+<Focused checks, required checks, observed results, and unattempted proof.>
 
-Type: grilling
-Status: open
+## Result
 
-<!-- Optional dependency line: Blocked by: 02, 03 -->
+<Verified outcome, limitations, and follow-up. Update before moving to completed/.>
